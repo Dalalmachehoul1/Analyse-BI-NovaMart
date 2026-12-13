@@ -1,3 +1,4 @@
+
 \# Projet BI – NovaMart
 
 
@@ -175,4 +176,8 @@ Projet académique – IGOV
 Master Informatique – Gouvernance et Transformation Digitale
 
 
+
+
+# Analyse-BI-NovaMart
+Projet de Business Intelligence et d'analyse de données avec Power BI
 
